@@ -4,6 +4,7 @@ const myArr=[0,1,2,3,4,5]
 // myArr.push(6)
 // myArr.pop() // It will remove the last value from the Array
 console.log(myArr)
+//hiii
 
 myArr.unshift(9)
 myArr.shift()// It will remove the value from the starting
